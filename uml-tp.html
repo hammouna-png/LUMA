@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LUMA | Travaux Pratiques UML</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .documents {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .document-item {
+            background-color: white;
+            border: 1px solid #D6C6A5;
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(23, 38, 61, 0.08);
+        }
+
+        .pdf-icon {
+            font-size: 42px;
+            margin-bottom: 12px;
+        }
+
+        .document-item h3 {
+            color: #17263D;
+            margin-bottom: 10px;
+        }
+
+        .document-item p {
+            color: #555;
+            margin-bottom: 18px;
+        }
+
+        .document-item a {
+            display: inline-block;
+            background-color: #17263D;
+            color: white;
+            text-decoration: none;
+            padding: 10px 18px;
+            border-radius: 7px;
+        }
+
+        .document-item a:hover {
+            background-color: #D6C6A5;
+            color: #17263D;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- En-tête du site -->
+    
+<header>
+    <img src="images/logo.png" alt="Logo LUMA">
+
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="s3.html">Semestre 3</a>
+    </nav>
+</header>
+    <!-- Contenu principal -->
+    <main>
+
+        <section id="accueil">
+            <h2>Travaux Pratiques – Programmation Objet UML</h2>
+
+            <p>
+                Bienvenue dans l'espace des travaux pratiques
+                du module Programmation Objet UML.
+                Retrouvez ici les différentes séances de TP
+                et consultez les documents disponibles.
+            </p>
+        </section>
+
+        <!-- Liste des travaux pratiques -->
+        <section class="documents">
+
+            <div class="document-item">
+                <div class="pdf-icon"><i class="fa-solid fa-book"></i></div>
+                <h3>TP 1</h3>
+                <p>Première séance de travaux pratiques.</p>
+                <a href="documents/tp/tp1.pdf">Consulter le TP</a>
+            </div>
+
+            <div class="document-item">
+                <div class="pdf-icon"><i class="fa-solid fa-book"></i></div>
+                <h3>TP 2</h3>
+                <p>Deuxième séance de travaux pratiques.</p>
+                <a href="documents/tp/tp2.pdf">Consulter le TP</a>
+            </div>
+
+            <div class="document-item">
+                <div class="pdf-icon"><i class="fa-solid fa-book"></i></div>
+                <h3>TP 3</h3>
+                <p>Troisième séance de travaux pratiques.</p>
+                <a href="documents/tp/tp3.pdf">Consulter le TP</a>
+            </div>
+
+            <div class="document-item">
+                <div class="pdf-icon"><i class="fa-solid fa-book"></i></div>
+                <h3>TP 4</h3>
+                <p>Quatrième séance de travaux pratiques.</p>
+                <a href="documents/tp/tp4.pdf">Consulter le TP</a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>© 2026 LUMA - Ressources universitaires</p>
+    </footer>
+
+</body>
+
+</html>

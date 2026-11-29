@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMA | TD Langues</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .documents {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .document-item {
+            background-color: white;
+            border: 1px solid #D6C6A5;
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(23, 38, 61, 0.08);
+        }
+
+        .document-item .pdf-icon {
+            font-size: 42px;
+            color: #D65B52;
+            margin-bottom: 12px;
+        }
+
+        .document-item h3 {
+            color: #17263D;
+            margin-bottom: 10px;
+        }
+
+        .document-item p {
+            color: #555;
+            margin-bottom: 18px;
+        }
+
+        .document-item a {
+            display: inline-block;
+            background-color: #17263D;
+            color: white;
+            text-decoration: none;
+            padding: 10px 18px;
+            border-radius: 7px;
+        }
+
+        .document-item a:hover {
+            background-color: #D6C6A5;
+            color: #17263D;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="images/logo.png" alt="Logo LUMA">
+
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="s3.html">Semestre 3</a>
+    </nav>
+</header>
+<main>
+    <section id="accueil">
+        <h2>Travaux Dirigés 📝 Langues</h2>
+        <p>
+            Bienvenue dans l'espace dédié aux travaux dirigés du module Langues.
+            Retrouvez ici les différents exercices et consultez les documents.
+        </p>
+    </section>
+
+    <section class="documents">
+
+        <div class="document-item">
+            <div class="pdf-icon"><i class="fa-solid fa-book"></i></div>
+            <h3>TD 1</h3>
+            <p>Premier travail dirigé.</p>
+            <a href="documents/td/langues-td1.pdf">Consulter le TD</a>
+        </div>
+
+        <div class="document-item">
+            <div class="pdf-icon"><i class="fa-solid fa-book"></i></div>
+            <h3>TD 2</h3>
+            <p>Deuxième travail dirigé.</p>
+            <a href="documents/td/langues-td2.pdf">Consulter le TD</a>
+        </div>
+
+        <div class="document-item">
+            <div class="pdf-icon"><i class="fa-solid fa-book"></i></div>
+            <h3>TD 3</h3>
+            <p>Troisième travail dirigé.</p>
+            <a href="documents/td/langues-td3.pdf">Consulter le TD</a>
+        </div>
+
+        <div class="document-item">
+            <div class="pdf-icon"><i class="fa-solid fa-book"></i></div>
+            <h3>TD 4</h3>
+            <p>Quatrième travail dirigé.</p>
+            <a href="documents/td/langues-td4.pdf">Consulter le TD</a>
+        </div>
+
+    </section>
+</main>
+
+</body>
+</html>
